@@ -1,0 +1,23 @@
+# Decisão Editorial e Roteiro de Revisão · Editorial Decision & Revision Roadmap
+
+> Gerado pelo editor/sintetizador. Regra de ouro: não invente comentários de revisão; cada apontamento deve ser diretamente rastreável a pareceres de revisores específicos. Se o revisor sob o papel de Advogado do Diabo (Devil's Advocate) classificar uma falha como CRÍTICA (CRITICAL), a decisão final nunca poderá ser "Aceitar (Accept)".
+
+## Decisão (Decision)
+☐ Aceitar (Accept)  
+☐ Revisão Menor (Minor Revision)  
+☐ Revisão Maior (Major Revision)  
+☐ Rejeitar (Reject)
+
+## Texto da Carta de Decisão (Destinada aos Autores)
+- **Síntese e Avaliação Geral do Manuscrito**:
+- **Pontos Fortes Consensuais** (reconhecidos por ≥3 revisores):
+- **Problemas Consensuais** (apontados por ≥3 revisores; obrigatoriamente a serem resolvidos):
+- **Pontos de Divergência** (opiniões discordantes entre revisores, com arbitragem e justificativa do editor):
+- **Desafios Críticos do Advogado do Diabo (Devil's Advocate)** (com marcações explícitas de CRÍTICO ou MAIOR):
+
+## Roteiro de Revisão (Revision Roadmap) (Ordenado por prioridade; pode ser fornecido diretamente ao modo de escrita)
+| # | Prioridade | Problema Identificado (Rastreabilidade/Revisor) | Alteração Esperada (Recomendação) | Seções Afetadas |
+|---|---|---|---|---|
+| 1 | Crítica (Critical) | | | |
+| 2 | Maior (Major) | | | |
+| 3 | Menor (Minor) | | | |
