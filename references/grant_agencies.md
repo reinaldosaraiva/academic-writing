@@ -52,6 +52,38 @@ A CAPES atua na avaliação de programas de pós-graduação, fomento a bolsas d
 
 ---
 
+### 1.4 Uso de Inteligência Artificial Generativa em Propostas, Relatórios e Avaliações
+
+As agências federais passaram a regular o uso de IA generativa (IAG) em 2026. Confira sempre o texto vigente das portarias e o edital específico, pois atos complementares ainda podem detalhar formulários e exceções.
+
+#### CNPq
+- **Portaria CNPq nº 2.664, de 06/03/2026 (art. 9º, I, alíneas c a e)**: o uso de IAG em qualquer fase deve ser declarado nos próprios textos, indicando a ferramenta e a finalidade; é vedado apresentar conteúdo gerado por IAG como produção humana.
+- **Portaria CNPq nº 3.004, de 16/11/2026 (arts. 4º, 7º e 8º)**: a declaração informa ferramenta, versão, fase e finalidade do uso, no campo próprio do sistema ou, na falta dele, em seção específica do documento. É vedado inserir em ferramentas de IAG material sob avaliação; pareceristas não podem submeter propostas de terceiros a essas ferramentas.
+
+#### CAPES
+- **Portaria CAPES nº 494, de 10/12/2026 (DOU de 14/12/2026)**:
+  - teses e dissertações devem declarar o uso de IA (art. 14);
+  - propostas e relatórios passam a ter campo obrigatório de "Declaração de Uso de Ferramentas de IA" (art. 32), cujo modelo e hipóteses de dispensa dependem de ato complementar (arts. 32 e 39);
+  - é vedada a redação automatizada de seções substantivas e a atribuição de autoria a sistemas de IA (art. 30);
+  - em relatórios, a IA pode ser usada apenas para organizar, formatar, revisar e traduzir (art. 33).
+
+#### FAPESP
+- Não foi localizada norma específica da FAPESP sobre uso de IA em propostas ou relatórios até 18/12/2026. Aplique as boas práticas gerais (declaração transparente, responsabilidade integral do proponente, nenhuma IA como autora) e consulte o Código de Boas Práticas Científicas da FAPESP e a chamada vigente.
+
+#### Implicações para esta skill (Modo 4)
+- Informe ao proponente quais trechos foram produzidos ou revisados com apoio desta skill, para que ele possa preencher a declaração exigida.
+- Em propostas à CAPES, atue em estrutura, revisão de linguagem e sugestões, sem entregar seções substantivas redigidas integralmente.
+- Não processe propostas de terceiros recebidas para parecer ad hoc no CNPq: a portaria veda inserir esse material em ferramentas de IAG.
+
+Fontes (consultadas em 18/12/2026):
+- Portaria CAPES nº 494/2026, publicada em gov.br: https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf
+- Portaria CNPq nº 2.664/2026, cópia hospedada pela ABMES: https://abmes.org.br/arquivos/legislacoes/Portaria-cnpq-2664-2026-03-06.pdf
+- Portaria CNPq nº 3.004/2026, cópia hospedada pela UESC: https://www.uesc.br/ppgeca/2026/portaria-cnpq-3004-2026.pdf
+
+As portarias do CNPq foram lidas em cópias secundárias. Verifique a redação oficial no Diário Oficial da União (https://www.in.gov.br) antes de citar literalmente.
+
+---
+
 ## 2. Agências de Fomento Internacionais (EUA)
 
 ### 2.1 NIH (National Institutes of Health)
@@ -96,7 +128,7 @@ Foca no financiamento de tecnologias disruptivas e revolucionárias de alta segu
 #### Métricas de Sucesso DARPA:
 - **DARPA-Hard**: Desafios extremamente complexos de engenharia ou ciência básica. "Se der certo, o que muda? Quem se importa?"
 - **Fases e Marcos Restritos**: O financiamento é liberado de forma incremental e condicionado ao cumprimento estrito de metas de desempenho técnico e demonstrações de protótipos funcionais.
-- Utilização frequente do formato de perguntas da Hebrer (Heilmeier Catechism) para estruturar a proposta de forma clara, pragmática e orientada a resultados tangíveis.
+- Utilização frequente do formato de perguntas do Catecismo de Heilmeier (Heilmeier Catechism) para estruturar a proposta de forma clara, pragmática e orientada a resultados tangíveis.
 
 ---
 

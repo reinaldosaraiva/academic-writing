@@ -1,0 +1,15 @@
+from: markdown
+columns: 30
+pdf-engine: xelatex
+include-in-header:
+  - ${.}/header_artigo.tex
+metadata:
+  lang: pt-BR
+variables:
+  documentclass: article
+  fontsize: 11pt
+  geometry:
+    - a4paper
+    - margin=2.5cm
+  indent: true
+  colorlinks: true

@@ -1,6 +1,6 @@
 # Lista de Verificação Sistemática de Revisão por Pares (Peer Review Checklist)
 
-Este documento apresenta a lista de verificação detalhada em 7 etapa para guiar pareceristas científicos em avaliações de alta qualidade, aplicável a periódicos nacionais e internacionais.
+Este documento apresenta a lista de verificação detalhada em 7 etapas para guiar pareceristas científicos em avaliações de alta qualidade, aplicável a periódicos nacionais e internacionais.
 
 ---
 
@@ -15,10 +15,13 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 ---
 
 ## Etapa 2 · Análise Seção por Seção (IMRaD)
+> Para cada seção, liste as fraquezas em ordem de gravidade e depois as forças. Inclua legendas, notas de tabelas, apêndices e material suplementar, com o mesmo rigor do texto principal. Cada achado traz um trecho literal pesquisável do manuscrito e uma severidade (Crítico / Maior / Menor / Informativo).
+
 ### 2.1 Título e Resumo (Title & Abstract)
 - O título é informativo, preciso, conciso e específico? Reflete fielmente o conteúdo do artigo?
 - O resumo sintetiza de forma clara os objetivos, o desenho metodológico básico, os resultados quantitativos mais relevantes e as conclusões principais?
-- O resumo atende às limitações de palavras impostas pelo periódico?
+- A contribuição principal está dita de forma explícita, em poucas frases, sem exagero nem adjetivos de autoelogio?
+- O resumo atende às limitações de palavras impostas pelo periódico? Na ausência delas, segue a **ABNT NBR 6028:2021** (artigos: 100 a 250 palavras, parágrafo único, palavras-chave separadas por ponto e vírgula)?
 - No Brasil, atende à norma **ABNT NBR 6022** para elementos pré-textuais e de estruturação de artigos?
 
 ### 2.2 Introdução (Introduction)
@@ -26,6 +29,8 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 - A lacuna de conhecimento científica (motivação do estudo) é claramente delineada?
 - A literatura acadêmica recente e relevante foi apropriadamente mapeada?
 - Os objetivos específicos do trabalho e as hipóteses de pesquisa estão claramente declarados no final da introdução?
+- A introdução evita detalhes de método (versões, parâmetros, instrumentos) que pertencem aos Métodos?
+- Afirmações coletivas ("sabe-se que", "é amplamente aceito") vêm acompanhadas de citação?
 
 ### 2.3 Métodos (Methods)
 - A metodologia está detalhada o suficiente para permitir que o estudo seja integralmente replicado por terceiros?
@@ -45,6 +50,8 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 - As limitações teóricas e práticas do estudo são devidamente apontadas e discutidas?
 - Os resultados encontrados foram confrontados criticamente com o estado da arte e a literatura científica recente?
 - São sugeridas direções futuras de investigação com base no trabalho?
+- A conclusão vai além de parafrasear o resumo, acrescentando interpretação, implicações ou perspectivas?
+- São mostrados casos de falha, resultados negativos ou situações em que o método não funciona?
 
 ### 2.6 Referências (References)
 - Todas as fontes citadas no corpo do texto constam na listagem final de referências (e vice-versa)?
@@ -75,11 +82,18 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 ---
 
 ## Etapa 5 · Qualidade de Figuras e Tabelas
-- Os elementos visuais possuem alta resolução, clareza gráfica e leitura inteligível de textos internos?
-- Os eixos de gráficos possuem legendas precisas contendo todas as unidades físicas de medida correspondentes?
+> Regras completas e identificadores (`V-*`) em `references/figures_tables.md`.
+
+- Os elementos visuais possuem alta resolução, clareza gráfica e leitura inteligível de textos internos no tamanho impresso?
+- Os eixos de gráficos possuem legendas precisas contendo todas as unidades físicas de medida correspondentes? Eixos truncados estão sinalizados?
 - Os marcadores de significância estatística (asteriscos, letras) e as barras de erro (SD, SEM, IC 95%) estão precisamente definidos e justificados em cada legenda?
 - As figuras usam paletas de cores amigáveis a daltônicos (colorblind-friendly)?
 - Há evidências de possíveis manipulações impróprias de imagens digitais (recortes suspeitos, ajustes seletivos de contraste ou brilho)?
+- Cada figura e tabela comunica uma conclusão clara e é compreensível apenas pela imagem e pelo título/legenda?
+- Todo elemento visual é citado no texto e posicionado perto do trecho que o discute? Há resultados repetidos entre figuras e tabelas?
+- A forma do gráfico é adequada ao dado (linhas só para sequências ordenadas; setores e áreas só para partes de um total)? Os dados individuais ou a variabilidade são mostrados, e não apenas médias?
+- A identificação e a fonte seguem o padrão do destino (periódico; ou ABNT NBR 6022/14724: identificação acima, fonte obrigatória abaixo, inclusive para produção própria)? As tabelas seguem o IBGE (sem traços verticais laterais, fonte no rodapé, sinais convencionais explicados)?
+- **Checagem factual**: os valores, rótulos, *n*, unidades e a direção dos efeitos nas figuras e tabelas coincidem com o texto, o resumo e os Métodos?
 
 ---
 
@@ -88,6 +102,7 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 - **Pesquisa Animal**: Há especificação do número de licença e aprovação por Comitê de Ética no Uso de Animais (CEUA/CONCEA)? Os princípios dos 3Rs (Replacement, Reduction, Refinement) foram aplicados?
 - **Conflito de Interesses**: Todos os autores declararam formalmente a ausência ou presença de eventuais interesses financeiros ou acadêmicos conflitantes?
 - **Originalidade**: Há detecção de possíveis trechos de plágio, autoplágio (duplicação de textos próprios) ou fatiamento de publicação (salami slicing)?
+- **Uso de Inteligência Artificial**: Se ferramentas de IA generativa foram usadas, o uso está declarado com ferramenta e finalidade (em Métodos ou Agradecimentos, conforme o periódico)? Nenhuma ferramenta de IA consta como autora? (COPE, ICMJE, SciELO; ver `references/submission_checklist.md`, seção 4.)
 
 ---
 
@@ -96,11 +111,15 @@ Este documento apresenta a lista de verificação detalhada em 7 etapa para guia
 - A linguagem acadêmica é formal, objetiva e concisa?
 - Todos os acrônimos e termos técnicos especializados foram adequadamente definidos em sua primeira aparição no manuscrito?
 - Para artigos redigidos em língua inglesa ou de submissão internacional, a linguagem está polida ao nível de um falante nativo?
+- O texto é conciso, sem fórmulas genéricas típicas de texto automático ("é importante destacar que", "desempenha um papel crucial") e sem abuso de travessões?
+- Números, unidades, separador decimal, siglas e nomes de grupos e variáveis são usados de forma consistente em todo o manuscrito?
+(Regras completas e identificadores `E-*` em `references/writing_style.md`.)
 
 ---
 
 ## Estrutura Recomendada para o Relatório de Parecer
-1. **Resumo Executivo (Summary)**: Uma síntese concisa do manuscrito avaliado e a recomendação final recomendada (Aceitar / Revisão Menor / Revisão Maior / Rejeitar).
+0. **Aviso de verificação humana**: O parecer começa informando que cada item deve ser verificado por uma pessoa, pois a análise automatizada pode conter falsos positivos e falsos negativos.
+1. **Resumo Executivo (Summary)**: Uma síntese concisa do manuscrito avaliado e a recomendação final (Aceitar / Revisão Menor / Revisão Maior / Rejeitar).
 2. **Pontos Fortes Principais (Major Strengths)**: 2 a 3 destaques positivos fundamentais.
-3. **Comentários Principais (Major Comments)**: Críticas que impactam a validade, novidade científica ou interpretação dos dados. Devem ser numeradas, indicando claramente onde reside o problema e sugerindo caminhos de resolução.
-4. **Comentários Secundários (Minor Comments)**: Correções de clareza de escrita, erros de digitação, sugestões de formatação visual ou de legenda.
+3. **Comentários Principais (Major Comments)**: Críticas que impactam a validade, novidade científica ou interpretação dos dados. Devem ser numeradas, com severidade (Crítico ou Maior), trecho literal pesquisável que localize o problema e caminhos de resolução.
+4. **Comentários Secundários (Minor Comments)**: Correções de clareza de escrita, erros de digitação, sugestões de formatação visual ou de legenda, com severidade (Menor ou Informativo) e trecho literal pesquisável.
